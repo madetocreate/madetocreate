@@ -10,7 +10,7 @@ Most of it comes back to the Knowledge Graph. An agent that forgets everything b
 
 **Recent releases**
 
-[ai-shield v0.5.2](https://github.com/studiomeyer-io/ai-shield/releases/tag/v0.5.2) — 2026-11-01  
+[ai-shield v0.6.0](https://github.com/studiomeyer-io/ai-shield/releases/tag/v0.6.0) — 2026-12-17  
 [local-memory-mcp v2.4.4](https://github.com/studiomeyer-io/local-memory-mcp/releases/tag/v2.4.4) — 2026-11-01  
 [mcp-academy v0.6.0](https://github.com/studiomeyer-io/mcp-academy/releases/tag/v0.6.0) — 2026-11-01  
 [mcp-armor v0.8.2](https://github.com/studiomeyer-io/mcp-armor/releases/tag/v0.8.2) — 2026-11-01  
@@ -19,7 +19,7 @@ Most of it comes back to the Knowledge Graph. An agent that forgets everything b
 [mcp-spec-migrator-2511 v0.1.2](https://github.com/studiomeyer-io/mcp-spec-migrator-2511/releases/tag/v0.1.2) — 2026-11-01  
 [mcp-stateless-migrator v0.1.3](https://github.com/studiomeyer-io/mcp-stateless-migrator/releases/tag/v0.1.3) — 2026-11-01  
 
-<sub>Updated weekly. Last run 2026-12-13.</sub>
+<sub>Updated weekly. Last run 2026-12-17.</sub>
 
 <!-- /recent-releases -->
 
